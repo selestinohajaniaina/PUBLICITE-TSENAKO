@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TSeNAKO — Votre épicerie, bien en main.</title>
+  <link rel="stylesheet" href="affiche.css">
+  <script>if (new URLSearchParams(location.search).get('format') === 'a4') document.documentElement.classList.add('format-a4');</script>
+  <script src="catalogue.js" defer></script>
+</head>
+<body>
+  <main class="poster" aria-labelledby="titre">
+    <div class="art">
+      <header class="brand">
+        <span class="brand__lockup"><img src="assets/tsenako.webp" alt="" width="45" height="45">TSeNAKO<span class="brand__point"></span></span>
+        <span class="brand__audience">L’appli des épiceries<br>et des commerces alimentaires</span>
+      </header>
+
+      <div class="headline">
+        <h1 id="titre">Votre épicerie,<br><span>bien en main.</span></h1>
+        <p>Du rayon à la facture, gardez le fil.</p>
+      </div>
+
+      <div class="stage" aria-hidden="true"><div class="stage__ring"></div></div>
+
+      <section class="proof" aria-label="Fonctionnalités principales">
+        <div class="proof__heading"><strong>Retrouvez vos stocks.</strong><br>Regroupez produits, prix et quantités.</div>
+        <div class="preview">
+          <div class="preview__chart">
+            <div><b>Évolution des ventes</b><span>7 derniers mois</span></div>
+            <div class="bars" aria-hidden="true">
+              <i style="--bar:29%"></i><i style="--bar:45%"></i><i style="--bar:38%"></i><i style="--bar:62%"></i><i style="--bar:53%"></i><i style="--bar:73%"></i><i style="--bar:94%"></i>
+            </div>
+          </div>
+          <p><strong>Suivez vos ventes.</strong> Visualisez leur évolution mois par mois.</p>
+        </div>
+        <div class="preview preview--invoice">
+          <div class="receipt-preview">
+            <div><b>Facture</b><small>Exemple fictif</small></div><strong>18 700 Ar</strong>
+          </div>
+          <p><strong>Facturez vos commandes.</strong> Imprimez ou partagez la facture en image.</p>
+        </div>
+      </section>
+
+      <div class="phone-wrap">
+        <div class="phone" aria-label="Aperçu publicitaire de l’écran Produits">
+          <div class="phone__screen">
+            <div class="phone__status"><b>9:41</b><span class="phone__island"></span><span>▪▪▪ ▰</span></div>
+            <div class="app-header"><span>Produits</span><span class="app-header__more">🇲🇬 ⋮</span></div>
+            <div class="app-search"><img src="assets/search.svg" alt=""> Rechercher</div>
+            <div class="products" id="products"></div>
+            <div class="app-tabs">
+              <div><img src="assets/storefront-outline.svg" alt="">Accueil</div>
+              <div><img src="assets/receipt-outline.svg" alt="">Commandes</div>
+              <div class="app-tabs__current"><img src="assets/business.svg" alt="">Produits</div>
+            </div>
+            <div class="phone__home" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+
+      <img class="groceries groceries--basket" src="assets/panier.webp" alt="">
+      <img class="groceries groceries--pantry" src="assets/garde-manger.webp" alt="">
+      <footer class="footer">
+        <div class="cta">
+          <h2>Modernisez votre épicerie<br>dès aujourd’hui !</h2>
+          <p>Application<br>disponible à la vente</p>
+        </div>
+        <p class="disclosure">Visuels de démonstration. Produits, prix en ariary et promotions fictifs.</p>
+      </footer>
+    </div>
+  </main>
+</body>
+</html>
