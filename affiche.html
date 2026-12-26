@@ -6,7 +6,7 @@
   <title>TSeNAKO — Votre commerce dans votre poche.</title>
   <link rel="stylesheet" href="affiche.css">
   <script>if (new URLSearchParams(location.search).get('format') === 'a4') document.documentElement.classList.add('format-a4');</script>
-  <script src="catalogue.js" defer></script>
+  <script src="commandes.js" defer></script>
 </head>
 <body>
   <main class="poster" aria-labelledby="titre">
@@ -38,7 +38,7 @@
 
         <div class="preview preview--invoice">
           <div class="receipt-preview">
-            <div><b>Facture</b><small>Double Devise</small></div><strong>18 700 Ar ~ 93 500 Fmg</strong>
+            <div><b>Facture</b><small>Double Devise</small></div><strong>23 000 Ar ~ 115 000 Fmg</strong>
           </div>
           <p><strong>Facturez vos commandes.</strong> Imprimez ou partagez la facture en image.</p>
         </div>
@@ -53,16 +53,59 @@
       </section>
 
       <div class="phone-wrap">
-        <div class="phone" aria-label="Aperçu publicitaire de l’écran Produits">
+        <div class="phone" aria-label="Aperçu publicitaire de l’écran Commandes">
           <div class="phone__screen">
             <div class="phone__status"><b>9:41</b><span class="phone__island"></span><span>▪▪▪ ▰</span></div>
-            <div class="app-header"><span>Produits</span><span class="app-header__more">🇲🇬 ⋮</span></div>
-            <div class="app-search"><img src="assets/search.svg" alt=""> Rechercher</div>
-            <div class="products" id="products"></div>
+            <div class="app-header"><span>Commandes</span><span class="app-header__more">🇲🇬 ⋮</span></div>
+            <div class="order-demo" id="order-demo">
+              <section class="order-panel order-summary">
+                <div class="order-row"><strong>COMMANDE</strong><button type="button" data-view="history">Historique</button></div>
+                <div class="order-row"><small>#76C24FB18AD390E2</small><strong class="order-total"><small>(115 000 FMG)</small> 23 000 Ar</strong></div>
+              </section>
+              <div class="order-panel order-search"><div class="app-search"><img src="assets/search.svg" alt=""> Ajouter un produit ...</div></div>
+              <section class="order-panel">
+                <h2>Produits de la commande</h2>
+                <ul class="order-items">
+                  <li>
+                    <img class="order-image" src="assets/produits/riz.webp" alt="">
+                    <div><strong>Riz blanc</strong><small>3 600 Ar</small></div>
+                    <div class="order-controls">
+                      <div class="order-quantity"><span>−</span><b>2</b><span>+</span></div>
+                      <small class="order-subtotal"><strong>7 200 Ar</strong> <span aria-hidden="true">×</span></small>
+                    </div>
+                  </li>
+                  <li>
+                    <img class="order-image" src="assets/produits/huile.webp" alt="">
+                    <div><strong>Huile de soja</strong><small>8 500 Ar</small></div>
+                    <div class="order-controls">
+                      <div class="order-quantity"><span class="order-disabled">−</span><b>1</b><span>+</span></div>
+                      <small class="order-subtotal"><strong>8 500 Ar</strong> <span aria-hidden="true">×</span></small>
+                    </div>
+                  </li>
+                  <li>
+                    <img class="order-image" src="assets/produits/sucre.webp" alt="">
+                    <div><strong>Sucre blanc</strong><small>4 500 Ar</small></div>
+                    <div class="order-controls">
+                      <div class="order-quantity"><span class="order-disabled">−</span><b>1</b><span>+</span></div>
+                      <small class="order-subtotal"><strong>4 500 Ar</strong> <span aria-hidden="true">×</span></small>
+                    </div>
+                  </li>
+                  <li>
+                    <img class="order-image" src="assets/produits/biscuits.webp" alt="">
+                    <div><strong>Biscuits</strong><small>1 400 Ar</small></div>
+                    <div class="order-controls">
+                      <div class="order-quantity"><span>−</span><b>2</b><span>+</span></div>
+                      <small class="order-subtotal"><strong>2 800 Ar</strong> <span aria-hidden="true">×</span></small>
+                    </div>
+                  </li>
+                </ul>
+              </section>
+              <div class="order-actions" aria-hidden="true"><span>Annuler</span><span>Valider</span></div>
+            </div>
             <div class="app-tabs">
               <div><img src="assets/storefront-outline.svg" alt="">Accueil</div>
-              <div><img src="assets/receipt-outline.svg" alt="">Commandes</div>
-              <div class="app-tabs__current"><img src="assets/business.svg" alt="">Produits</div>
+              <div class="app-tabs__current"><img src="assets/receipt-outline.svg" alt="">Commandes</div>
+              <div><img src="assets/business.svg" alt="">Produits</div>
             </div>
             <div class="phone__home" aria-hidden="true"></div>
           </div>
