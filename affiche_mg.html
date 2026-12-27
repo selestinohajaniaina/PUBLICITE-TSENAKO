@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="mg">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TSeNAKO — Ao am-paosinao ny fivarotanao.</title>
+  <link rel="stylesheet" href="affiche.css">
+  <script>if (new URLSearchParams(location.search).get('format') === 'a4') document.documentElement.classList.add('format-a4');</script>
+  <script src="commandes.js" defer></script>
+</head>
+<body>
+  <main class="poster" aria-labelledby="titre">
+    <div class="art">
+      <header class="brand">
+        <span class="brand__lockup"><img src="assets/tsenako.webp" alt="" width="45" height="45">TSeNAKO<span class="brand__point"></span></span>
+        <span class="brand__audience">Ny entanao rehetra.<br>Ny fitantanana azy rehetra.</span>
+      </header>
+
+      <div class="headline">
+        <h1 id="titre">Ny fivarotanao,<br><span>ao am-paosinao.</span></h1>
+        <p>Tantano amin’ny findainao ny entana sy ny tahiry ary ny varotrao.</p>
+      </div>
+
+      <div class="stage" aria-hidden="true"><div class="stage__ring"></div></div>
+
+      <section class="proof" aria-label="Fampiasa lehibe">
+        <div class="proof__heading"><strong>Finday kely,<br>fitantanana feno.</strong><br>Atambaro ny entana sy ny vidiny ary ny isany.</div>
+
+        <div class="preview">
+          <div class="preview__chart">
+            <div><b>Fivoaran’ny varotra</b><span>7 volana farany</span></div>
+            <div class="bars" aria-hidden="true">
+              <i style="--bar:29%"></i><i style="--bar:45%"></i><i style="--bar:38%"></i><i style="--bar:62%"></i><i style="--bar:53%"></i><i style="--bar:73%"></i><i style="--bar:94%"></i>
+            </div>
+          </div>
+          <p><strong>Araho ny varotrao.</strong> Jereo ny fivoaran’ny fivarotanao.</p>
+        </div>
+
+        <div class="preview preview--invoice">
+          <div class="receipt-preview">
+            <div><b>Faktiora</b><small>Vola roa</small></div><strong>23 000 Ar ~ 115 000 FMG</strong>
+          </div>
+          <p><strong>Manaova faktiora ho an’ny kaomandinao.</strong> Ataovy pirinty na zarao ho sary ny faktiora.</p>
+        </div>
+
+        <div class="preview preview--invoice">
+          <div class="">
+            <div><b>Kajy ho azy ny fitambarany.</b></div>
+          </div>
+          <p>Ampidiro ny entana, dia kajiana ho azy ny fitambarany.</p>
+        </div>
+
+      </section>
+
+      <div class="phone-wrap">
+        <div class="phone" aria-label="Santionan’ny efijery Kaomandy">
+          <div class="phone__screen">
+            <div class="phone__status"><b>9:41</b><span class="phone__island"></span><span>▪▪▪ ▰</span></div>
+            <div class="app-header"><span>Kaomandy</span><span class="app-header__more">🇲🇬 ⋮</span></div>
+            <div class="order-demo" id="order-demo">
+              <section class="order-panel order-summary">
+                <div class="order-row"><strong>KAOMANDY</strong><button type="button" data-view="history">Kaomandy voatahiry</button></div>
+                <div class="order-row"><small>#76C24FB18AD390E2</small><strong class="order-total"><small>(115 000 FMG)</small> 23 000&nbsp;Ar</strong></div>
+              </section>
+              <div class="order-panel order-search"><div class="app-search"><img src="assets/search.svg" alt=""> Hampiditra entana ...</div></div>
+              <section class="order-panel">
+                <h2>Entana ao amin’ny kaomandy</h2>
+                <ul class="order-items">
+                  <li>
+                    <img class="order-image" src="assets/produits/riz.webp" alt="">
+                    <div><strong>Vary fotsy</strong><small>3 600 Ar</small></div>
+                    <div class="order-controls">
+                      <div class="order-quantity"><span>−</span><b>2</b><span>+</span></div>
+                      <small class="order-subtotal"><strong>7 200 Ar</strong> <span aria-hidden="true">×</span></small>
+                    </div>
+                  </li>
+                  <li>
+                    <img class="order-image" src="assets/produits/huile.webp" alt="">
+                    <div><strong>Menaka soja</strong><small>8 500 Ar</small></div>
+                    <div class="order-controls">
+                      <div class="order-quantity"><span class="order-disabled">−</span><b>1</b><span>+</span></div>
+                      <small class="order-subtotal"><strong>8 500 Ar</strong> <span aria-hidden="true">×</span></small>
+                    </div>
+                  </li>
+                  <li>
+                    <img class="order-image" src="assets/produits/sucre.webp" alt="">
+                    <div><strong>Siramamy fotsy</strong><small>4 500 Ar</small></div>
+                    <div class="order-controls">
+                      <div class="order-quantity"><span class="order-disabled">−</span><b>1</b><span>+</span></div>
+                      <small class="order-subtotal"><strong>4 500 Ar</strong> <span aria-hidden="true">×</span></small>
+                    </div>
+                  </li>
+                  <li>
+                    <img class="order-image" src="assets/produits/biscuits.webp" alt="">
+                    <div><strong>Biskoitra</strong><small>1 400 Ar</small></div>
+                    <div class="order-controls">
+                      <div class="order-quantity"><span>−</span><b>2</b><span>+</span></div>
+                      <small class="order-subtotal"><strong>2 800 Ar</strong> <span aria-hidden="true">×</span></small>
+                    </div>
+                  </li>
+                </ul>
+              </section>
+              <div class="order-actions" aria-hidden="true"><span>Hanafoana</span><span>Hanamarina</span></div>
+            </div>
+            <div class="app-tabs">
+              <div><img src="assets/storefront-outline.svg" alt="">Fandraisana</div>
+              <div class="app-tabs__current"><img src="assets/receipt-outline.svg" alt="">Kaomandy</div>
+              <div><img src="assets/business.svg" alt="">Entana</div>
+            </div>
+            <div class="phone__home" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+
+      <img class="groceries groceries--basket" src="assets/panier.webp" alt="">
+      <img class="groceries groceries--pantry" src="assets/garde-manger.webp" alt="">
+      <footer class="footer">
+        <div class="cta">
+          <h2>Mora ampiasaina,<br>tsy mila solosaina!</h2>
+          <p>Efa azo vidiana<br>ny rindranasa</p>
+        </div>
+        <p class="disclosure">Mora · Haingana · Fiteny maro · Azo amboarina</p>
+      </footer>
+    </div>
+  </main>
+</body>
+</html>

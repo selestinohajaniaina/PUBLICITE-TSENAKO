@@ -19,12 +19,32 @@ const orders = [
 ];
 
 const formatNumber = new Intl.NumberFormat('fr');
+const malagasy = document.documentElement.lang === 'mg';
+const malagasyLabels = {
+  'Historique': 'Kaomandy voatahiry',
+  'Retour': 'Hiverina',
+  'Facture': 'Faktiora',
+  'Produit': 'Entana',
+  'Qté': 'Isa',
+  'Prix unitaire': 'Vidin’ny iray',
+  'Sous-total': 'Zana-tambany',
+  'Total': 'Fitambarany',
+  'Nouvelle commande': 'Kaomandy vaovao',
+  'Farine de blé': 'Lafarinina varimbazaha',
+  'Œufs': 'Atody',
+  'Sucre blanc': 'Siramamy fotsy',
+  'Riz blanc': 'Vary fotsy',
+  'Huile de soja': 'Menaka soja',
+  'Lait entier': 'Ronono manontolo',
+  'Biscuits': 'Biskoitra',
+};
+const label = text => malagasy ? malagasyLabels[text] : text;
 const ariary = amount => `${formatNumber.format(amount)}&nbsp;Ar`;
 const orderTotal = order => order.lines.reduce((total, [, quantity, price]) => total + quantity * price, 0);
 
 function showHistory() {
   orderDemo.innerHTML = `<section class="order-panel order-history">
-    <div class="order-row"><h2>Historique</h2><button type="button" data-view="current">Retour</button></div>
+    <div class="order-row"><h2>${label('Historique')}</h2><button type="button" data-view="current">${label('Retour')}</button></div>
     ${orders.map((order, index) => `<button type="button" class="order-row" data-order="${index}">
       <span>#${order.reference}<small>${order.date}</small></span>
       <strong>${ariary(orderTotal(order))}</strong>
@@ -34,16 +54,16 @@ function showHistory() {
 
 function showInvoice(order) {
   orderDemo.innerHTML = `<article class="order-panel">
-    <header><h2>Facture</h2><small>#${order.reference}<br>${order.date}</small></header>
+    <header><h2>${label('Facture')}</h2><small>#${order.reference}<br>${order.date}</small></header>
     <table class="order-invoice">
-      <thead><tr><th scope="col">Produit</th><th scope="col">Qté</th><th scope="col">Prix unitaire</th><th scope="col">Sous-total</th></tr></thead>
+      <thead><tr><th scope="col">${label('Produit')}</th><th scope="col">${label('Qté')}</th><th scope="col">${label('Prix unitaire')}</th><th scope="col">${label('Sous-total')}</th></tr></thead>
       <tbody>${order.lines.map(([name, quantity, price]) => `<tr>
-        <th scope="row">${name}</th><td>${quantity}</td><td>${ariary(price)}</td><td>${ariary(quantity * price)}</td>
+        <th scope="row">${label(name)}</th><td>${quantity}</td><td>${ariary(price)}</td><td>${ariary(quantity * price)}</td>
       </tr>`).join('')}</tbody>
-      <tfoot><tr><th scope="row" colspan="3">Total</th><td><strong>${ariary(orderTotal(order))}</strong></td></tr></tfoot>
+      <tfoot><tr><th scope="row" colspan="3">${label('Total')}</th><td><strong>${ariary(orderTotal(order))}</strong></td></tr></tfoot>
     </table>
-    <button type="button" data-view="current">Nouvelle commande</button>
-    <button type="button" data-view="history">Retour</button>
+    <button type="button" data-view="current">${label('Nouvelle commande')}</button>
+    <button type="button" data-view="history">${label('Retour')}</button>
   </article>`;
 }
 
