@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TSeNAKO — Affiche boutiques de vêtements</title>
+  <link rel="stylesheet" href="affiche.css">
+  <script>if (new URLSearchParams(location.search).get('format') === 'a4') document.documentElement.classList.add('format-a4');</script>
+  <script id="order-history-data" type="application/json">
+    [
+      {"reference":"AC10DE72BF439805","date":"24/12/2026 12:15","lines":[["T-shirt terracotta",2,15000],["Chemise en lin",2,28000]]},
+      {"reference":"5AB04F231D9C768E","date":"24/12/2026 11:42","lines":[["Jean bleu clair",2,35000]]},
+      {"reference":"CF5631A2BA90ED14","date":"23/12/2026 19:28","lines":[["Robe vert sauge",2,45000],["Chemise en lin",1,28000]]}
+    ]
+  </script>
+  <script src="commandes.js" defer></script>
+</head>
+<body class="boutique">
+  <main class="poster" aria-labelledby="titre">
+    <div class="art">
+      <header class="brand">
+        <span class="brand__lockup"><img src="assets/tsenako.webp" alt="" width="45" height="45">TSeNAKO<span class="brand__point"></span></span>
+        <span class="brand__audience">Pour les boutiques<br>de vêtements</span>
+      </header>
+
+      <div class="headline">
+        <h1 id="titre">Votre boutique,<br><span>dans votre poche.</span></h1>
+        <p>Gérez vos vêtements, vos stocks et vos ventes depuis votre téléphone.</p>
+      </div>
+
+      <div class="stage" aria-hidden="true"><div class="stage__ring"></div></div>
+
+      <section class="proof" aria-label="Fonctionnalités principales">
+        <div class="proof__heading"><strong>Votre catalogue<br>au même endroit.</strong><br>T-shirts, jeans, robes, chemises…</div>
+
+        <div class="preview">
+          <div class="preview__chart">
+            <div><b>Évolution des ventes</b><span>7 derniers mois</span></div>
+            <div class="bars" aria-hidden="true">
+              <i style="--bar:29%"></i><i style="--bar:45%"></i><i style="--bar:38%"></i><i style="--bar:62%"></i><i style="--bar:53%"></i><i style="--bar:73%"></i><i style="--bar:94%"></i>
+            </div>
+          </div>
+          <p><strong>Suivez vos ventes.</strong> Consultez le chiffre d’affaires de votre boutique.</p>
+        </div>
+
+        <div class="preview preview--invoice">
+          <div class="receipt-preview">
+            <div><b>Facture</b><small>Ariary et FMG</small></div><strong>138 000 Ar · 690 000 FMG</strong>
+          </div>
+          <p><strong>Facturez vos commandes.</strong> Imprimez ou partagez la facture en image.</p>
+        </div>
+
+        <div class="preview preview--invoice">
+          <div class="">
+            <div><b>Calculez le total automatiquement.</b></div>
+          </div>
+          <p>Ajoutez les vêtements et ajustez les quantités.</p>
+        </div>
+
+      </section>
+
+      <div class="phone-wrap">
+        <div class="phone" aria-label="Aperçu publicitaire de l’écran Commandes">
+          <div class="phone__screen">
+            <div class="phone__status"><b>9:41</b><span class="phone__island"></span><span>▪▪▪ ▰</span></div>
+            <div class="app-header"><span>Commandes</span><span class="app-header__more">🇲🇬 ⋮</span></div>
+            <div class="order-demo" id="order-demo">
+              <section class="order-panel order-summary">
+                <div class="order-row"><strong>COMMANDE</strong><button type="button" data-view="history">Historique</button></div>
+                <div class="order-row"><small>#76C24FB18AD390E2</small><strong class="order-total"><small>(690 000 FMG)</small> 138 000 Ar</strong></div>
+              </section>
+              <div class="order-panel order-search"><div class="app-search"><img src="assets/search.svg" alt=""> Ajouter un article…</div></div>
+              <section class="order-panel">
+                <h2>Articles de la commande</h2>
+                <ul class="order-items">
+                  <li>
+                    <img class="order-image" src="assets/boutique/t-shirt.webp" alt="">
+                    <div><strong>T-shirt terracotta</strong><small>15 000 Ar</small></div>
+                    <div class="order-controls">
+                      <div class="order-quantity"><span>−</span><b>2</b><span>+</span></div>
+                      <small class="order-subtotal"><strong>30 000 Ar</strong> <span aria-hidden="true">×</span></small>
+                    </div>
+                  </li>
+                  <li>
+                    <img class="order-image" src="assets/boutique/jean.webp" alt="">
+                    <div><strong>Jean bleu clair</strong><small>35 000 Ar</small></div>
+                    <div class="order-controls">
+                      <div class="order-quantity"><span class="order-disabled">−</span><b>1</b><span>+</span></div>
+                      <small class="order-subtotal"><strong>35 000 Ar</strong> <span aria-hidden="true">×</span></small>
+                    </div>
+                  </li>
+                  <li>
+                    <img class="order-image" src="assets/boutique/robe.webp" alt="">
+                    <div><strong>Robe vert sauge</strong><small>45 000 Ar</small></div>
+                    <div class="order-controls">
+                      <div class="order-quantity"><span class="order-disabled">−</span><b>1</b><span>+</span></div>
+                      <small class="order-subtotal"><strong>45 000 Ar</strong> <span aria-hidden="true">×</span></small>
+                    </div>
+                  </li>
+                  <li>
+                    <img class="order-image" src="assets/boutique/chemise.webp" alt="">
+                    <div><strong>Chemise en lin</strong><small>28 000 Ar</small></div>
+                    <div class="order-controls">
+                      <div class="order-quantity"><span class="order-disabled">−</span><b>1</b><span>+</span></div>
+                      <small class="order-subtotal"><strong>28 000 Ar</strong> <span aria-hidden="true">×</span></small>
+                    </div>
+                  </li>
+                </ul>
+              </section>
+              <div class="order-actions" aria-hidden="true"><span>Annuler</span><span>Valider</span></div>
+            </div>
+            <div class="app-tabs">
+              <div><img src="assets/storefront-outline.svg" alt="">Accueil</div>
+              <div class="app-tabs__current"><img src="assets/receipt-outline.svg" alt="">Commandes</div>
+              <div><img src="assets/business.svg" alt="">Produits</div>
+            </div>
+            <div class="phone__home" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+
+      <footer class="footer">
+        <div class="cta">
+          <h2>De la commande<br>à la facture.</h2>
+          <p>Application<br>disponible à la vente</p>
+        </div>
+        <p class="disclosure">Aperçu de l’application · Vêtements et prix illustratifs</p>
+      </footer>
+    </div>
+  </main>
+</body>
+</html>

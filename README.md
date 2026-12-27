@@ -24,3 +24,7 @@ L’interface utilise Ionic avec un bleu primaire proche de #3880ff, des surface
 ## Affiche restaurants
 
 Ouvrir `affiche-restaurants.html` pour la version réseaux sociaux ou ajouter `?format=a4` pour l’aperçu A4. La commande de démonstration présente une pizza Margherita, un cheeseburger, du poulet rôti avec du riz et des samoussas. Les prix sont illustratifs. Les visuels sont dans `assets/restaurant/`.
+
+## Affiche boutiques de vêtements
+
+Ouvrir `affiche-boutique.html` pour l’affiche interactive ou ajouter `?format=a4` pour l’aperçu A4. Le PNG social dans `exports/` est une composition statique de 1080 × 1350 px. La commande de démonstration présente un t-shirt, un jean, une robe et une chemise. Les prix sont illustratifs.

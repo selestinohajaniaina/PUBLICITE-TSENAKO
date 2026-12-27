@@ -672,3 +672,24 @@ body {
   right: 1.8cqw;
   width: 29cqw;
 }
+
+.boutique .stage {
+  background:
+    radial-gradient(ellipse at 86% 76%, #edbb9e 0%, transparent 60%),
+    linear-gradient(135deg, #f5eadb 10%, #e6ebdc 55%, #f7e5d1 100%);
+}
+
+.boutique .groceries {
+  border: .55cqw solid #fffdf6;
+  border-radius: 1.5cqw;
+}
+
+.boutique .groceries--basket {
+  left: 4.2cqw;
+  width: 27cqw;
+}
+
+.boutique .groceries--pantry {
+  right: 2.8cqw;
+  width: 26cqw;
+}
