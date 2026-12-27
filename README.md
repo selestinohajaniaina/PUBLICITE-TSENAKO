@@ -20,3 +20,7 @@ L’interface utilise Ionic avec un bleu primaire proche de #3880ff, des surface
 - Le contenu du téléphone se règle dans catalogue.js. La page catalogue.html montre les 25 produits de démonstration, avec leurs catégories, formats, stocks, prix fictifs en ariary et un exemple de promotion fictive.
 - Le dossier exports/ contient le PNG social, le PNG A4 à haute résolution et le PDF A4. Le PDF est au format fini 210 × 297 mm, sans fond perdu. Le texte reste sélectionnable.
 - Les visuels produits sont des illustrations photoréalistes générées pour la campagne. L’écran est une reconstitution publicitaire d’après l’application. Les produits, prix, stocks, promotions et chiffres affichés ne sont pas des offres commerciales.
+
+## Affiche restaurants
+
+Ouvrir `affiche-restaurants.html` pour la version réseaux sociaux ou ajouter `?format=a4` pour l’aperçu A4. La commande de démonstration présente une pizza Margherita, un cheeseburger, du poulet rôti avec du riz et des samoussas. Les prix sont illustratifs. Les visuels sont dans `assets/restaurant/`.

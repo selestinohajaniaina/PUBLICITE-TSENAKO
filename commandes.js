@@ -1,6 +1,7 @@
 const orderDemo = document.querySelector('#order-demo');
 const currentOrder = orderDemo.innerHTML;
-const orders = [
+const customHistory = document.querySelector('#order-history-data');
+const orders = customHistory ? JSON.parse(customHistory.textContent) : [
   {
     reference: 'AC10DE72BF439805',
     date: '24/12/2026 09:15',

@@ -656,3 +656,19 @@ body {
 .order-invoice :is(th, td) { padding: .65cqw .25cqw; border-bottom: .1cqw solid #3880ff33; text-align: end; }
 .order-invoice th:first-child { text-align: start; }
 .order-invoice td { white-space: nowrap; }
+
+.restaurant .stage {
+  background:
+    radial-gradient(ellipse at 86% 76%, #f6d5a1 0%, transparent 58%),
+    linear-gradient(135deg, #edf1df 10%, #e3ecd4 54%, #f9e8cf 100%);
+}
+
+.restaurant .groceries--basket {
+  left: 5cqw;
+  width: 30cqw;
+}
+
+.restaurant .groceries--pantry {
+  right: 1.8cqw;
+  width: 29cqw;
+}
